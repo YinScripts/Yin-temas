@@ -92,7 +92,7 @@ local DEFAULT_SOUND = "rbxassetid://138567614125924"
 return {
 
     --// Versión del archivo (incrementar al hacer cambios)
-    Version = 24,
+    Version = 25,
 
     --// Tema por defecto
     DefaultTheme = "Dark",
@@ -222,8 +222,8 @@ return {
             Sound      = DEFAULT_SOUND,
             Sprite = {
                 SheetIds = {
-                    "rbxassetid://115366413234406",
-                    "rbxassetid://131142623360778",
+                    "rbxassetid://79960377273719",
+                    "rbxassetid://74916021725800",
                 },
                 Columns        = 4,
                 Rows           = 5,
@@ -252,8 +252,8 @@ return {
             Sound      = DEFAULT_SOUND,
             Sprite = {
                 SheetIds = {
-                    "rbxassetid://129029945647096",
-                    "rbxassetid://119451434229236",
+                    "rbxassetid://105434242297844",
+                    "rbxassetid://99274762315558",
                 },
                 Columns        = 4,
                 Rows           = 5,
