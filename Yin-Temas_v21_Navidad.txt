@@ -92,14 +92,14 @@ local DEFAULT_SOUND = "rbxassetid://138567614125924"
 return {
 
     --// Versión del archivo (incrementar al hacer cambios)
-    Version = 25,
+    Version = 26,
 
     --// Tema por defecto
     DefaultTheme = "Dark",
 
     --// Orden en que aparecen los botones en la pestaña Temas
     Order = {
-        "DarkV0", "Dark", "Senju", "SenjuV2", "Navidad", "DarkV2", "Glass", "GlassDark",
+        "DarkV0", "Dark", "Senju", "SenjuV2", "Navidad", "DarkV2", "Glass",
         "Red", "RedV2",
         "Pink", "PinkV2", "PinkV3", "PinkV4", "PinkV5", "PinkV6", "PinkV7",
         "Blue", "BlueV2",
@@ -204,66 +204,26 @@ return {
             Effect     = "Off",
         },
 
-        --// Glass / GlassDark (20/12, sugerido por un usuario): ventana de vidrio. Glass.Alpha la vuelve semitransparente
-        --// (se ve el juego detras); el sprite es un reflejo PNG con transparencia que cruza el vidrio cada 2 s.
+        --// Glass (20/12, sugerido por un usuario): vidrio ahumado como la barra de controles de Spotify. Glass.Alpha es la
+        --// transparencia de la ventana y Glass.Inner la de tarjetas/pestañas/toggles (llevan humo y borde fino).
         Glass = {
             Palette = {
-                Background = RGB(236, 244, 250),
-                Secondary  = RGB(255, 255, 255),
-                AccentOff  = RGB(190, 205, 222),
-                Text       = RGB(26, 38, 54),
-                TextDim    = RGB(70, 88, 110),
-                Stroke     = RGB(255, 255, 255),
-                Accent     = RGB(70, 160, 225),
-                ToggleOn   = RGB(70, 160, 225),
-                TabActive  = RGB(255, 255, 255),
-                Border     = RGB(255, 255, 255),
+                Background     = RGB(14, 14, 16),
+                Secondary      = RGB(14, 14, 16),
+                AccentOff      = RGB(70, 70, 76),
+                Text           = RGB(245, 245, 247),
+                TextDim        = RGB(175, 175, 182),
+                Stroke         = RGB(105, 105, 110),
+                Accent         = RGB(255, 255, 255),
+                ToggleOn       = RGB(30, 215, 96),
+                SliderFill     = RGB(255, 255, 255),
+                TabActive      = RGB(60, 60, 66),
+                Border         = RGB(105, 105, 110),
+                PillBackground = RGB(14, 14, 16),
             },
             Sound      = DEFAULT_SOUND,
-            Sprite = {
-                SheetIds = {
-                    "rbxassetid://79960377273719",
-                    "rbxassetid://74916021725800",
-                },
-                Columns        = 4,
-                Rows           = 5,
-                FrameWidth     = 256,
-                FrameHeight    = 192,
-                FramesPerSheet = { 20, 20 },
-                FPS            = 20,
-            },
             Effect     = "Off",
-            Glass      = { Alpha = 0.45 },
-        },
-
-        GlassDark = {
-            Palette = {
-                Background = RGB(18, 22, 32),
-                Secondary  = RGB(34, 40, 56),
-                AccentOff  = RGB(60, 70, 90),
-                Text       = RGB(240, 246, 255),
-                TextDim    = RGB(170, 185, 205),
-                Stroke     = RGB(200, 225, 255),
-                Accent     = RGB(120, 200, 255),
-                ToggleOn   = RGB(120, 200, 255),
-                TabActive  = RGB(60, 75, 100),
-                Border     = RGB(200, 225, 255),
-            },
-            Sound      = DEFAULT_SOUND,
-            Sprite = {
-                SheetIds = {
-                    "rbxassetid://105434242297844",
-                    "rbxassetid://99274762315558",
-                },
-                Columns        = 4,
-                Rows           = 5,
-                FrameWidth     = 256,
-                FrameHeight    = 192,
-                FramesPerSheet = { 20, 20 },
-                FPS            = 20,
-            },
-            Effect     = "Off",
-            Glass      = { Alpha = 0.4 },
+            Glass      = { Alpha = 0.48, Inner = 0.62 },
         },
 
         --// ════════════════════════════════════════════════════════════════
