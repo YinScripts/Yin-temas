@@ -92,7 +92,7 @@ local DEFAULT_SOUND = "rbxassetid://138567614125924"
 return {
 
     --// Versión del archivo (incrementar al hacer cambios)
-    Version = 27,
+    Version = 28,
 
     --// Tema por defecto
     DefaultTheme = "Dark",
@@ -204,26 +204,27 @@ return {
             Effect     = "Off",
         },
 
-        --// Glass (20/12, sugerido por un usuario): vidrio ahumado como la barra de controles de Spotify. Glass.Alpha es la
-        --// transparencia de la ventana y Glass.Inner la de tarjetas/pestañas/toggles (llevan humo y borde fino).
+        --// Glass (20/12, sugerido por un usuario): vidrio claro. La ventana y las tarjetas casi no tienen relleno (blanco
+        --// muy transparente) y el vidrio se nota en el borde blanco brillante (lo agrega la libreria con Glass).
+        --// Glass.Alpha = transparencia de la ventana, Glass.Inner = la de tarjetas y botones.
         Glass = {
             Palette = {
-                Background     = RGB(14, 14, 16),
-                Secondary      = RGB(14, 14, 16),
-                AccentOff      = RGB(70, 70, 76),
-                Text           = RGB(245, 245, 247),
-                TextDim        = RGB(175, 175, 182),
-                Stroke         = RGB(105, 105, 110),
+                Background     = RGB(255, 255, 255),
+                Secondary      = RGB(255, 255, 255),
+                AccentOff      = RGB(200, 210, 222),
+                Text           = RGB(255, 255, 255),
+                TextDim        = RGB(225, 232, 242),
+                Stroke         = RGB(255, 255, 255),
                 Accent         = RGB(255, 255, 255),
-                ToggleOn       = RGB(30, 215, 96),
+                ToggleOn       = RGB(120, 200, 255),
                 SliderFill     = RGB(255, 255, 255),
-                TabActive      = RGB(60, 60, 66),
-                Border         = RGB(105, 105, 110),
-                PillBackground = RGB(14, 14, 16),
+                TabActive      = RGB(200, 215, 230),
+                Border         = RGB(255, 255, 255),
+                PillBackground = RGB(255, 255, 255),
             },
             Sound      = DEFAULT_SOUND,
             Effect     = "Off",
-            Glass      = { Alpha = 0.48, Inner = 0.62 },
+            Glass      = { Alpha = 0.88, Inner = 0.85 },
             TransparentTabs = true,
         },
 
