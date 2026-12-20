@@ -92,7 +92,7 @@ local DEFAULT_SOUND = "rbxassetid://138567614125924"
 return {
 
     --// Versión del archivo (incrementar al hacer cambios)
-    Version = 29,
+    Version = 30,
 
     --// Tema por defecto
     DefaultTheme = "Dark",
@@ -224,7 +224,7 @@ return {
             },
             Sound      = DEFAULT_SOUND,
             Effect     = "Off",
-            Glass      = { Alpha = 0.88, Inner = 0.85 },
+            Glass      = { Alpha = 0.93, Inner = 0.9 },
             TransparentTabs = true,
         },
 
